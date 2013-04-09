@@ -2,3 +2,5 @@
    * [[Milestone 8|7.0.0-M8]]
    * [[Milestone 9|7.0.0-M9]]
    * [[Release Candidate 1|7.0.0-RC1]]
+* **Release notes for Scalaz 7.1**
+   * [[Milestone 1 (unreleased)|7.1.0-M1]]
