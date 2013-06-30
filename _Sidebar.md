@@ -6,6 +6,6 @@
    * [[Release Candidate 2|7.0.0-RC2]]
    * [[Final|7.0.0]]
 * **Release notes for Scalaz 7.0.x**
-   * [[7.0.1 (unreleased)|7.0.1]]
+   * [[7.0.1|7.0.1]]
 * **Release notes for Scalaz 7.1**
    * [[Milestone 1 (unreleased)|7.1.0-M1]]
