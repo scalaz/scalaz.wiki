@@ -10,3 +10,4 @@
    * [[7.0.2|7.0.2]]
 * **Release notes for Scalaz 7.1**
    * [[Milestone 1|7.1.0-M1]]
+* [[Roadmap]]
