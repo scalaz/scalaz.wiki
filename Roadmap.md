@@ -1,5 +1,5 @@
-Roadmap for Scalaz 7.1
-----------------------
+Scalaz 7.1
+----------
 
 ### `Unapply`
 
@@ -58,8 +58,8 @@ People should really be using shapeless. But `scalaz-typelevel` does have some g
 We need more tests. Random ideas: tests for all our instances for tagged types (e.g. `MinVal`/`MaxVal`/...), `Zipper`, `Rope`.
 
 
-Roadmap for Scalaz 7.2
-----------------------
+Scalaz 7.2
+----------
 
 ### Dropping support for Scala 2.9.x
 
