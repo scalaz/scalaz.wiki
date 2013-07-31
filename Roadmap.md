@@ -26,6 +26,8 @@ trait UnapplyAux[TC[_[_]], MA, M[_], A] {
 
 ### Classify traits
 
+**Status: Mostly done as of 7.1.0-M2**
+
 Currently, there are a lot of traits in scalaz which could actually be (abstract, case) classes. For example, `NonEmptyList` could easily be turned into a `case class`. Such a transition is still source-compatible (and will even increase usefulness: pattern matching possible), and helps improving the binary-compatibility story. Transformers are likely affected, too (e.g. `Kleisli`).
 
 Task: `git grep trait`
