@@ -8,7 +8,7 @@
 * **Release notes for Scalaz 7.0.x**
    * [[7.0.1|7.0.1]]
    * [[7.0.2|7.0.2]]
-   * [[7.0.3 (unreleased)|7.0.3]]
+   * [[7.0.3|7.0.3]]
 * **Release notes for Scalaz 7.1**
    * [[Milestone 1|7.1.0-M1]]
    * [[Milestone 2|7.1.0-M2]]
