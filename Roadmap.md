@@ -40,7 +40,7 @@ Scala 2.9.3 has SIP-14 (Futures and Promises), too. Since support for 2.9.2 has 
 
 ### `FingerTree`, `Rope`, `Cord`
 
-There are almost certainly some bugs and stack overflows hiding in there (look at the tests, and at [b41e157b](https://github.com/scalaz/scalaz/commit/b41e157b0eced814c9c6cc3373eca5dfd7343385)).
+There are almost certainly some bugs and stack overflows hiding in there (look at the tests, and at [b41e157b](https://github.com/scalaz/scalaz/commit/b41e157b0eced814c9c6cc3373eca5dfd7343385), although that one has be fixed already). Also, more fundamentally, [#373](https://github.com/scalaz/scalaz/issues/373).
 
 Task: Fix those bugs. Compare performance to Scala's `Vector`.
 
