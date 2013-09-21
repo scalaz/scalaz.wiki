@@ -13,5 +13,5 @@
 * **Release notes for Scalaz 7.1**
    * [[Milestone 1|7.1.0-M1]]
    * [[Milestone 2|7.1.0-M2]]
-   * [[Milestone 3 (unreleased)|7.1.0-M3]]
+   * [[Milestone 3|7.1.0-M3]]
 * [[Roadmap]]
