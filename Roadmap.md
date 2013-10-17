@@ -35,6 +35,8 @@ Task: `git grep trait`
 
 ### SIP-14
 
+**Status: In progress**
+
 Scala 2.9.3 has SIP-14 (Futures and Promises), too. Since support for 2.9.2 has recently been dropped, we should start moving instances from [scalaz-contrib](https://github.com/typelevel/scalaz-contrib/tree/v0.1.4/scala210) to scalaz proper.
 
 
@@ -49,6 +51,7 @@ Task: Fix those bugs. Compare performance to Scala's `Vector`.
 
 Task: Investigate whether data types like `scalaz.Alpha`, `scalaz.CharSet`, `scalaz.Digit`, ... are actually used, and consider moving them to scalaz-contrib.
 
+Task: Fix some Unicode mess, and make sure that they are consistent, as outlined [there](https://groups.google.com/d/msg/scalaz/hg78gCuNyXU/XQdwPWetQjUJ).
 
 ### Deprecate `typelevel`
 
