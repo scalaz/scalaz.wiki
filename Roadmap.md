@@ -51,7 +51,7 @@ Task: Fix those bugs. Compare performance to Scala's `Vector`.
 
 Task: Investigate whether data types like `scalaz.Alpha`, `scalaz.CharSet`, `scalaz.Digit`, ... are actually used, and consider moving them to scalaz-contrib.
 
-Task: Fix some Unicode mess, and make sure that they are consistent, as outlined [there](https://groups.google.com/d/msg/scalaz/hg78gCuNyXU/XQdwPWetQjUJ).
+Task: Fix some Unicode mess, and make sure that they are consistent, as outlined [here](https://github.com/scalaz/scalaz/issues/482) and [there](https://groups.google.com/d/msg/scalaz/hg78gCuNyXU/XQdwPWetQjUJ).
 
 ### Deprecate `typelevel`
 
