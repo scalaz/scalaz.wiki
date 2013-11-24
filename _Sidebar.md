@@ -15,5 +15,5 @@
    * [[Milestone 1|7.1.0-M1]]
    * [[Milestone 2|7.1.0-M2]]
    * [[Milestone 3|7.1.0-M3]]
-   * [[Milestone 4 (unreleased)|7.1.0-M4]]
+   * [[Milestone 4|7.1.0-M4]]
 * [[Roadmap]]
