@@ -35,7 +35,7 @@ Task: `git grep trait`
 
 ### SIP-14
 
-**Status: In progress**
+**Status: Mostly done as of 7.1.0-M5**
 
 Scala 2.9.3 has SIP-14 (Futures and Promises), too. Since support for 2.9.2 has recently been dropped, we should start moving instances from [scalaz-contrib](https://github.com/typelevel/scalaz-contrib/tree/v0.1.4/scala210) to scalaz proper.
 
@@ -54,6 +54,8 @@ Task: Investigate whether data types like `scalaz.Alpha`, `scalaz.CharSet`, `sca
 Task: Fix some Unicode mess, and make sure that they are consistent, as outlined [here](https://github.com/scalaz/scalaz/issues/482) and [there](https://groups.google.com/d/msg/scalaz/hg78gCuNyXU/XQdwPWetQjUJ).
 
 ### Deprecate `typelevel`
+
+**Status: Deprecated as of 7.1.0-M4**
 
 People should really be using shapeless. But `scalaz-typelevel` does have some goodies, e.g. `Func` and type-safe `printf`. Move these to [shapeless-contrib](https://github.com/typelevel/shapeless-contrib), based on shapeless' `HList` implementation.
 
