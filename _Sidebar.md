@@ -18,4 +18,5 @@
    * [[Milestone 3|7.1.0-M3]]
    * [[Milestone 4|7.1.0-M4]]
    * [[Milestone 5|7.1.0-M5]]
+   * [[Milestone 6|7.1.0-M6]]
 * [[Roadmap]]
