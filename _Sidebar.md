@@ -1,3 +1,6 @@
+* Developer notes
+   * [[Backporting guidelines|Backporting-guidelines]]
+   * [[Roadmap]]
 * [[Release notes for Scalaz 6.0.x|6.0.x]]
 * **Release notes for Scalaz 7.0.0**
    * [[Milestone 8|7.0.0-M8]]
@@ -22,4 +25,3 @@
    * [[Milestone 7|7.1.0-M7]]
    * [[Release Candidate 1|7.1.0-RC1]]
 * **Release note for Scalaz 7.1.x**
-* [[Roadmap]]
