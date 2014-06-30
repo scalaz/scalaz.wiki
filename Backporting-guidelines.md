@@ -31,9 +31,15 @@ Larger additions (e.g. `IList`) can be added as a bulk item.
 How to backport
 ---------------
 
-Some general notes first: Backporting is not an exact science, and sometimes requires tradeoffs. When in doubt, don't backport. If necessary, don't backport a commit or a pull request in full, but only parts of it (but please make sure to document it in the commit message). Try to preserve the author of the original commit(s). `cherry-pick` does this automatically, but if you commit manually, you might need to specify `--author`. If you have to change the commit significantly, it's okay to have your name as author. In that case, please include the original author in the commit message, like so (e.g. [09324f1fb1]):
+Some general notes first: Backporting is not an exact science, and sometimes requires tradeoffs. When in doubt, don't backport. If necessary, don't backport a commit or a pull request in full, but only parts of it (but please make sure to document it in the commit message). Try to preserve the author of the original commit(s). `cherry-pick` does this automatically, but if you commit manually, you might need to specify `--author`. If you have to change the commit significantly, it's okay to have your name as author. In that case, please include the original author in the commit message, like so (e.g. [09324f1fb1]), and document your changes:
 
-`Original commit by @<username>`
+```
+Original commit by @<username>
+<old-commit-message>
+
+Changes to the original commit:
+- ...
+```
 
 Backporting usually consists of these steps, depending on what you are backporting:
 
