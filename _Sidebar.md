@@ -26,3 +26,4 @@
    * [[Release Candidate 1|7.1.0-RC1]]
    * [[Release Candidate 2|7.1.0-RC2]]
 * **Release note for Scalaz 7.1.x**
+   * [[7.1.0|7.1.0]]
