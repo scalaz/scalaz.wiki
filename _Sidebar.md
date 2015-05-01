@@ -29,6 +29,7 @@
 * **Release note for Scalaz 7.1.x**
    * [[7.1.0|7.1.0]]
    * [[7.1.1|7.1.1]]
+   * [[7.1.2|7.1.2]]
 * **Release notes for Scalaz 7.2.0**
    * [[7.2.0-M1]]
 
