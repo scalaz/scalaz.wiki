@@ -7,7 +7,7 @@
 Preliminaries
 -------------
 
-Both new features and bug fixes should be backported to older branches (7.0+, not to 6.0!), if the changes maintain source and binary compatibility. Mechanized checks are available only for the second criterion, by invoking `mima-report-binary-issues` (or `mimaReportBinaryIssues` on newer SBT versions). Source compatibility needs to be checked by careful investigation of the diff. In many cases, binary implies source compatibility, but not always.
+Both new features and bug fixes should be backported to older branches (7.0+, not to 6.0!), if the changes maintain source and binary compatibility. Mechanized checks are available only for the second criterion, by invoking `mimaReportBinaryIssues`. Source compatibility needs to be checked by careful investigation of the diff. In many cases, binary implies source compatibility, but not always.
 
 
 What to backport
