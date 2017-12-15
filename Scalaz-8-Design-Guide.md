@@ -24,7 +24,7 @@
 
 # Extension Methods
 
-# Polymorphic Values
+# Abstract (a.k.a. Opaque) Data Types
 
 # Syntax Encoding
 
