@@ -4,7 +4,11 @@
 # Laws
 
 ## Algebraic
+
+
 ## Operational
+
+Type classes whose definitions that do not permit algebraic laws may specify _operational_ laws, which may be tested using the Scalaz unit testing framework.
 
 # Evaluation
 
@@ -14,15 +18,23 @@
 
 # Variance
 
+All data structures and type classes should be invariant.
+
+*TODO: Any exceptions?*
+
 # Polymorphic Values
 
 # Naming Conventions
 
 # Partial Functions
 
+Scala partial functions (`PartialFunction`) may be accepted by Scalaz methods, but may not be returned from them.
+
 # Type Class Encoding
 
 # Extension Methods
+
+ * All data structures must have methods defined on them sufficient to cover all core functionality, so that data structures may be used directly without any syntax or type classes (@tomasmikula)
 
 # Abstract (a.k.a. Opaque) Data Types
 
