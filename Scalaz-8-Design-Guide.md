@@ -1,11 +1,41 @@
 
 # Introduction
 
-# Type Class Encoding
+# Laws
+
+## Algebraic
+## Operational
+
+# Evaluation
+
+## Data Structures
+
+## Methods
+
+# Variance
 
 # Polymorphic Values
 
+# Naming Conventions
+
+# Partial Functions
+
+# Type Class Encoding
+
+# Extension Methods
+
+# Polymorphic Values
+
+# Syntax Encoding
+
 # Hacks
+
+## Impure Code
+
+ * OK to accept if RT (e.g. lift into IO), not OK to return
+ * OK to hide fast impure code beneath pure interface
+
+## Implementation
 
 Implementation details do not matter, no matter how ugly or low-level they might be, provided that:
 
