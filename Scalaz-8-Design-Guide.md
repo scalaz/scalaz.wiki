@@ -1,10 +1,14 @@
-
 # Introduction
+
+This is the Scalaz 8 Design Guide.
+
+The document is intended to guide a uniform and consistent structure across Scalaz 8 and its modules.
 
 # Laws
 
 ## Algebraic
 
+*TODO*
 
 ## Operational
 
@@ -14,7 +18,11 @@ Type classes whose definitions that do not permit algebraic laws may specify _op
 
 ## Data Structures
 
+*TODO*
+
 ## Methods
+
+*TODO*
 
 # Variance
 
@@ -24,7 +32,18 @@ All data structures and type classes should be invariant.
 
 # Polymorphic Values
 
+*TODO*
+
 # Naming Conventions
+
+## Suffixes
+
+Each type/data class may be accompanied by one or more traits containing the following suffixes
+
+- `Class` - Simple creation of instances of the type
+- `Functions` - Functions operating on and creating instances of the type
+- `Instances` - Type class instances for the type
+- `Syntax` - Implicit syntax for operating on and creating instances of the type
 
 # Partial Functions
 
@@ -32,13 +51,38 @@ Scala partial functions (`PartialFunction`) may be accepted by Scalaz methods, b
 
 # Type Class Encoding
 
+*TODO*
+
 # Extension Methods
 
- * All data structures must have methods defined on them sufficient to cover all core functionality, so that data structures may be used directly without any syntax or type classes (@tomasmikula)
+All data structures must have methods defined on them sufficient to cover all core functionality, so that data structures may be used directly without any syntax or type classes (@tomasmikula)
 
 # Abstract (a.k.a. Opaque) Data Types
 
+*TODO*
+
 # Syntax Encoding
+
+Additional syntax for existing types is implemented using `Ops` classes.
+An implicit class will capture one or more objects and apply functions related to the supported data type.
+Whenever possible, the syntax functions should use macros to avoid any runtime costs.
+
+All syntax traits containing `Ops` classes should be included in the `AllSyntax` trait.
+
+# Type class instances
+
+*TODO*
+
+# Documentation
+
+## Scaladoc
+
+*TODO*
+
+## Examples
+
+The `examples` module contains a brief explanation and code samples for each type added to Scalaz 8.
+The module will be compiled, and hence type-checked, ensuring working code across all documentation.
 
 # Hacks
 
